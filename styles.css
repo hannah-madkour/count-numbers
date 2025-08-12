@@ -1,0 +1,23 @@
+body {
+  text-align: center;
+  background-color: #ade2d0;
+}
+input {
+  border: 2px solid rgba(128, 122, 119, 0.911);
+  padding: 4px;
+}
+button {
+  padding: 4px;
+  margin: 5px;
+}
+h1 {
+  color: rgb(104, 98, 95);
+}
+#countUp,
+#countDown {
+  display: inline-block;
+  min-width: 60px;
+  min-height: 60px;
+  border: 1px solid;
+  background-color: #fff;
+}
